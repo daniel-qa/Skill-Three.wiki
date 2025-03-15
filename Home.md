@@ -24,6 +24,7 @@
 
 ## [C#](https://github.com/daniel-qa/C_Sharp/wiki)
 
+## [C++](https://github.com/daniel-qa/C-Plu-Plus/wiki)
 
 ## 桌面應用
 
